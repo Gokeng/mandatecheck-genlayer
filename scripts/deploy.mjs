@@ -26,7 +26,7 @@ console.log("Balance:", (await client.getBalance({ address: account.address })).
 const estimate = await client.estimateTransactionFees({
   leaderTimeunitsAllocation: 125n,
   validatorTimeunitsAllocation: 250n,
-  executionBudgetPerRound: 1000000n,
+  executionBudgetPerRound: 100000000000000n,
   totalMessageFees: 0n,
   appealRounds: 1n,
   rotations: [1n, 1n],
